@@ -31,15 +31,17 @@ $(function () {
 
 
     // TODO 2 - Create Platforms
-
+   createPlatform(x, y, 7 ,  8)
+createPlatform(x, y,  8 ,  9 )
+createPlatform(x, y,  6,   10 )
+  createPlatform(x, y,   5, 7   )
 
 
 
     // TODO 3 - Create Collectables
-
-
-
-    
+ createPlatform( collectible,800   )
+ createPlatform(location,600,500   )
+ createPlatform(location,850,1200 )
     // TODO 4 - Create Cannons
 
 
